@@ -1,4 +1,3 @@
-{ config, pkgs, ... }:
 
 {
   xdg.mimeApps = {
