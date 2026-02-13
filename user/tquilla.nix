@@ -8,7 +8,7 @@
 
 #	~/.config
     configs = {
-		pwm = "bspwm";
+		bspwm = "bspwm";
 		polybar = "polybar";
 		sxhkd = "sxhkd";
 		nano = "nano";

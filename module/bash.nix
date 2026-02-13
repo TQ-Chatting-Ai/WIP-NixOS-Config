@@ -1,4 +1,3 @@
-{ config, pkgs, nixpkgs-unstable, pkgs-stable, ... }:
 
 {
   programs.bash = {

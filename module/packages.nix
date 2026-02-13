@@ -26,8 +26,8 @@
       evince
       obs-studio
       flameshot
-	helix
-	gparted
+    	helix
+    	gparted
 
     #  inputs.nixcats.packages.${pkgs.stdenv.hostPlatform.system}.default
     ])

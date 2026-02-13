@@ -1,5 +1,4 @@
-{ config, lib, pkgs, ... }:
-
+# ./module/Configuration.nix
 {
 	imports = [
 		./hardware-configuration.nix
@@ -13,12 +12,7 @@
 		keyMap = "us";
 	};
 		
-	nix.gc = {
-		automatic = true;
-		dates = "daily";
-		options = "--delete-older-than 3d";
-	};
-	
+	programs.git.enable = true;
 	programs.direnv.enable = true;
 	security.rtkit.enable = true;
 	system.stateVersion = "25.05";

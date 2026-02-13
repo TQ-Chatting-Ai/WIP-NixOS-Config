@@ -1,4 +1,3 @@
-{ config, lib, pkgs, service, ...  }:
 
 let
   home = "/home/tquilla";
